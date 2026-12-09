@@ -191,7 +191,9 @@
       svg.querySelectorAll('circle[tabindex="0"]').forEach((point,index)=>{point.addEventListener("pointerenter",()=>show(index));point.addEventListener("pointermove",()=>show(index));point.addEventListener("pointerleave",()=>group.setAttribute("visibility","hidden"));point.addEventListener("focus",()=>show(index));point.addEventListener("blur",()=>group.setAttribute("visibility","hidden"))});
     }
     function countUp(element){
-      const original=element.textContent,match=original.match(/-?[\d,]+(?:\.\d+)?/);
+      const original=element.textContent;
+      if(/[₹%]/.test(original))return;
+      const match=original.match(/-?[\d,]+(?:\.\d+)?/);
       if(!match)return;
       const target=Number(match[0].replace(/,/g,"")),digits=match[0].includes(".")?match[0].split(".")[1].length:0,prefix=original.slice(0,match.index),suffix=original.slice(match.index+match[0].length),duration=800,start=performance.now();
       function frame(now){const progress=Math.min((now-start)/duration,1),eased=1-Math.pow(1-progress,3),value=target*eased,formatted=progress===1?match[0]:value.toLocaleString("en-IN",{minimumFractionDigits:digits,maximumFractionDigits:digits});element.textContent=prefix+formatted+suffix;if(progress<1)requestAnimationFrame(frame)}
