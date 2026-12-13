@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mukhimsa14-debug.github.io/musa-mukhi/sitemap.xml
