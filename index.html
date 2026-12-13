@@ -54,7 +54,7 @@
     .projects{background:#0d1728;border-block:1px solid var(--line)}.project-switcher{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}.project-tab{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:16px 18px;text-align:left;color:var(--muted);cursor:pointer}.project-tab strong{display:block;color:var(--ink);font:800 16px "Manrope",sans-serif}.project-tab span{font-size:12px}.project-tab.active{border-color:var(--gold);background:linear-gradient(135deg,rgba(255,209,102,.13),rgba(111,150,255,.05))}.project-tab.active strong{color:var(--gold)}
     .dashboard{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}.dashboard-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;border-bottom:1px solid var(--line)}.dashboard-head h3{font-size:24px}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter{appearance:none;border:1px solid var(--line);border-radius:999px;background:#0c1524;color:var(--ink);padding:8px 12px;font:700 12px "DM Sans",sans-serif;cursor:pointer}.filter.active{background:var(--gold);color:#111827;border-color:var(--gold)}
     .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}.kpi{padding:20px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}.kpi span{color:var(--muted);font-size:12px}.kpi strong{display:block;font:800 clamp(20px,3vw,30px) "Manrope",sans-serif;margin-top:5px}.kpi em{display:block;color:var(--cyan);font-size:11px;font-style:normal;margin-top:3px}
-    .chart-grid{display:grid;grid-template-columns:1.45fr .55fr}.chart-panel{padding:22px}.chart-panel:first-child{border-right:1px solid var(--line)}.chart-title{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.chart-title span{color:var(--muted);font-size:12px}.chart-wrap{height:290px;position:relative}.chart-wrap svg{width:100%;height:100%;overflow:visible}.chart-wrap svg text{fill:#8e9db6;font-family:"DM Sans",sans-serif;font-size:11px}.chart-line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.8s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}.data-caption{color:var(--muted);font-size:12px;padding:0 22px 18px}.project-tab:hover,.filter:hover,.project-actions a:hover{transform:translateY(-1px);transition:transform .18s ease,border-color .18s ease}.filter:focus-visible,.project-tab:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .chart-grid{display:grid;grid-template-columns:1.45fr .55fr}.chart-panel{min-width:0;padding:22px}.chart-panel:first-child{border-right:1px solid var(--line)}.chart-title{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.chart-title span{color:var(--muted);font-size:12px}.chart-wrap{height:290px;position:relative;min-width:0;overflow:hidden}.chart-wrap svg{display:block;width:100%;height:100%;overflow:hidden}.chart-wrap svg text{fill:#8e9db6;font-family:"DM Sans",sans-serif;font-size:11px}.chart-line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.8s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}.data-caption{color:var(--muted);font-size:12px;padding:0 22px 18px}.project-tab:hover,.filter:hover,.project-actions a:hover{transform:translateY(-1px);transition:transform .18s ease,border-color .18s ease}.filter:focus-visible,.project-tab:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     .chart-hover line{stroke:rgba(237,243,255,.35);stroke-width:1;stroke-dasharray:3 4}.chart-hover rect{fill:#202e43;stroke:#50627d;stroke-width:1;rx:7}.chart-hover text{fill:var(--ink)!important;font-size:11px;font-weight:700}
     .reveal-ready [data-reveal]{opacity:0;transform:translateY(22px);filter:blur(5px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),filter .7s ease;transition-delay:var(--reveal-delay,0ms)}.reveal-ready [data-reveal].is-visible{opacity:1;transform:translateY(0);filter:blur(0)}
     .region-bars{display:grid;gap:15px;padding-top:8px}.region-row{display:grid;grid-template-columns:58px 1fr 74px;align-items:center;gap:10px;font-size:12px}.region-track{height:10px;background:#26344a;border-radius:99px;overflow:hidden}.region-track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--cyan));transform-origin:left;animation:grow 1.2s ease}@keyframes grow{from{transform:scaleX(.1)}}.region-row strong{text-align:right}.project-bottom{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.project-note,.project-actions{padding:22px}.project-note{border-right:1px solid var(--line)}.project-note p{color:var(--muted);font-size:14px;margin-top:8px}.project-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px}.project-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:800;font-size:13px}.project-actions a.primary{background:var(--gold);border-color:var(--gold);color:#111827}
@@ -106,7 +106,7 @@
 
     <section><div class="container"><div class="section-label">What the data says</div><div class="section-head"><h2>Key decisions.</h2></div><div class="insight-grid"><article class="insight"><strong>RETAIL · 2025</strong><h3>Investigate the sales slowdown</h3><p>Revenue fell 19.1% year over year, and orders fell from 1,361 to 1,122. Review late-year demand and check data completeness before changing plans.</p></article><article class="insight"><strong>KESTREL · 2026</strong><h3>Balance revenue with margin</h3><p>Electronics drives 51.4% of revenue, but its 21.7% gross margin is below the 30.4% overall rate. Check pricing, costs and discounts before scaling.</p></article><article class="insight"><strong>RETAIL TARGETS</strong><h3>Validate the target baseline</h3><p>2025 revenue is ₹68.46L against a workbook target of ₹4.86Cr (14.1% attainment). Confirm the target period and units first.</p></article></div><aside class="decision"><h3>Profitability check</h3><p>The workbook calculations show positive gross margins: 35.1% for the retail dataset and 30.4% for Kestrel. These are not net profit figures; rent, salaries, taxes and other operating expenses are not included. Treat them as dataset results, not verified company accounts.</p></aside></div></section>
 
-    <section class="contact" id="contact"><div class="container contact-grid"><div><div class="section-label">Contact</div><h2>Ready to contribute.</h2><p class="contact-copy">I am seeking a business or data internship from April to June 2027 where I can solve real problems, learn from experienced teams and add measurable value.</p></div><div class="contact-list"><div class="contact-item"><span>Email</span><a href="mailto:mukhimsa14@gmail.com">mukhimsa14@gmail.com</a></div><div class="contact-item"><span>Phone</span><a href="tel:+918928883508">+91 89288 83508</a></div><div class="contact-item"><span>LinkedIn</span><a href="https://www.linkedin.com/in/musa-shoaib-mukhi-41780a3b5" target="_blank" rel="noopener noreferrer">Musa Shoaib Mukhi</a></div><div class="contact-item"><span>Location</span><strong>Mira Road, Mumbai</strong></div></div></div></section>
+    <section class="contact" id="contact"><div class="container contact-grid"><div><div class="section-label">Contact</div><h2>Ready to contribute.</h2><p class="contact-copy">I am seeking a business or data internship from April to June 2027 where I can solve real problems, learn from experienced teams and add measurable value.</p></div><div class="contact-list"><div class="contact-item"><span>Email</span><a href="mailto:mukhimsa14@gmail.com">mukhimsa14@gmail.com</a></div><div class="contact-item"><span>Phone</span><a href="tel:+918928883508">+91 89288 83508</a></div><div class="contact-item"><span>LinkedIn</span><a href="https://www.linkedin.com/in/musa-shoaib-mukhi-41780a3b5" target="_blank" rel="noopener noreferrer">Musa Shoaib Mukhi</a></div><div class="contact-item"><span>GitHub</span><a href="https://github.com/mukhimsa14-debug" target="_blank" rel="noopener noreferrer">mukhimsa14-debug</a></div><div class="contact-item"><span>Location</span><strong>Mira Road, Mumbai</strong></div></div></div></section>
   </main>
   <footer>© <span id="year"></span> Musa Shoaib Mukhi · Business &amp; Data Analytics Portfolio</footer>
   <script>
@@ -119,17 +119,32 @@
       2025:{rev:6846006,profit:2385496,orders:1122,months:[1072403.5,755641.5,887775,819952,833878,485552.5,445212.5,685016.5,365530,313303.5,134806,46935],regions:[["East",773142],["North",1557512.5],["South",2781400.5],["West",1733951]]}
     };
     const months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-    function lineChart(svgId,values,color){
-      const svg=document.getElementById(svgId),w=620,h=290,p=72,top=24,bottom=42,plotW=w-p*2,plotH=h-top-bottom;
-      const max=Math.max(...values)*1.12,min=0;
-      const pts=values.map((v,i)=>[p+i*(plotW/(values.length-1)),top+plotH-(v-min)/(max-min)*plotH]);
+    function axisINR(value){
+      if(value===0)return "₹0";
+      const unit=value>=1e7?1e7:value>=1e5?1e5:1e3,suffix=value>=1e7?"Cr":value>=1e5?"L":"K";
+      const amount=value/unit;
+      return `₹${Number(amount.toFixed(amount%1===0?0:1))}${suffix}`;
+    }
+    function roundedAxis(maxValue){
+      const rawStep=maxValue/4,magnitude=Math.pow(10,Math.floor(Math.log10(rawStep))),normalized=rawStep/magnitude;
+      const step=(normalized<=1?1:normalized<=2?2:normalized<=2.5?2.5:normalized<=5?5:10)*magnitude;
+      const ticks=Math.ceil(maxValue/step);
+      return {step,max:ticks*step,ticks};
+    }
+    function lineChart(svgId,values,labels,color){
+      const svg=document.getElementById(svgId),w=Math.max(1,Math.round(svg.getBoundingClientRect().width)||620),h=svg.parentElement.clientHeight||290,left=62,right=10,top=24,bottom=34,plotW=w-left-right,plotH=h-top-bottom;
+      const axis=roundedAxis(Math.max(...values)),max=axis.max,pointGap=plotW/Math.max(1,values.length-1),labelStep=Math.max(1,Math.ceil(25/pointGap));
+      const labelIndexes=values.map((_,i)=>i).filter(i=>i%labelStep===0);
+      if(labelIndexes[labelIndexes.length-1]!==values.length-1){if((values.length-1-labelIndexes[labelIndexes.length-1])*pointGap<25)labelIndexes.pop();labelIndexes.push(values.length-1)}
+      svg.setAttribute("viewBox",`0 0 ${w} ${h}`);
+      const pts=values.map((v,i)=>[left+i*pointGap,top+plotH-v/max*plotH]);
       let s="";
-      for(let i=0;i<5;i++){const y=top+i*plotH/4;s+=`<line x1="${p}" x2="${w-p}" y1="${y}" y2="${y}" stroke="#26344a"/><text x="0" y="${y+4}">${fmtINR(max*(1-i/4))}</text>`}
-      pts.forEach((pt,i)=>{s+=`<text x="${pt[0]}" y="${h-10}" text-anchor="middle">${months[i]}</text>`});
+      for(let i=0;i<=axis.ticks;i++){const y=top+i*plotH/axis.ticks;s+=`<line x1="${left}" x2="${w-right}" y1="${y}" y2="${y}" stroke="#26344a"/><text x="2" y="${y+4}">${axisINR(max-i*axis.step)}</text>`}
+      labelIndexes.forEach(i=>{const pt=pts[i];s+=`<text x="${pt[0]}" y="${h-9}" text-anchor="middle">${labels[i]}</text>`});
       s+=`<path d="M${pts.map(pt=>pt.join(" ")).join(" L")}" fill="none" stroke="${color}" stroke-width="3" class="chart-line"/>`;
-      pts.forEach((pt,i)=>{s+=`<circle cx="${pt[0]}" cy="${pt[1]}" r="10" fill="transparent" tabindex="0" role="img" aria-label="${months[i]}: ${fmtINR(values[i])}"/><circle cx="${pt[0]}" cy="${pt[1]}" r="4" fill="${color}" stroke="#111c2e" stroke-width="2" pointer-events="none"/>`});
+      pts.forEach((pt,i)=>{s+=`<circle cx="${pt[0]}" cy="${pt[1]}" r="10" fill="transparent" tabindex="0" role="img" aria-label="${labels[i]}: ${fmtINR(values[i])}"/><circle cx="${pt[0]}" cy="${pt[1]}" r="4" fill="${color}" stroke="#111c2e" stroke-width="2" pointer-events="none"/>`});
       svg.innerHTML=s;
-      chartHover(svg,pts,months,values);
+      chartHover(svg,pts,labels,values,w,h,top,top+plotH);
     }
     function regionBars(elId,rows){
       const max=Math.max(...rows.map(r=>r[1]));
@@ -138,7 +153,7 @@
     function retailRender(year){
       const d=retail[year],isAll=year==="all";
       document.getElementById("retail-kpis").innerHTML=`<div class="kpi"><span>${isAll?"Total revenue":"Revenue"}</span><strong>${fmtINR(d.rev)}</strong><em>${isAll?"2023–2025":year}</em></div><div class="kpi"><span>Gross profit</span><strong>${fmtINR(d.profit)}</strong><em>Revenue less listed cost</em></div><div class="kpi"><span>Gross margin</span><strong>${(d.profit/d.rev*100).toFixed(1)}%</strong><em>Revenue less cost</em></div><div class="kpi"><span>Orders</span><strong>${d.orders.toLocaleString("en-IN")}</strong><em>${isAll?"Across all years":"Selected year"}</em></div>`;
-      lineChart("retail-chart",d.months,"#ffd166");regionBars("retail-regions",d.regions);
+      lineChart("retail-chart",d.months,months,"#ffd166");regionBars("retail-regions",d.regions);
       document.getElementById("retail-period").textContent=isAll?"2023–2025":year;
       if(year==="2025"){document.getElementById("retail-note-title").textContent="2025 performance insight";document.getElementById("retail-note").textContent="Revenue fell 19.1% from 2024, alongside a 17.6% drop in orders. January–May was stronger, while revenue declined through most of the second half."}
       else if(year==="2024"){document.getElementById("retail-note-title").textContent="2024 performance insight";document.getElementById("retail-note").textContent="This was the strongest year in the dataset. South contributed the largest revenue share, while monthly sales improved through the final quarter."}
@@ -168,28 +183,27 @@
       const rev=rows.reduce((sum,row)=>sum+row.revenue,0),profit=rows.reduce((sum,row)=>sum+row.profit,0),orders=rows.reduce((sum,row)=>sum+row.orders,0),margin=profit/rev;
       const periodLabel=period==="all"?"Jan–Sep 2026":labels[0]+"–"+labels[labels.length-1]+" 2026";
       document.getElementById("kestrel-kpis").innerHTML=`<div class="kpi"><span>Revenue</span><strong>${fmtINR(rev)}</strong><em>${periodLabel}</em></div><div class="kpi"><span>Gross profit</span><strong>${fmtINR(profit)}</strong><em>Revenue less listed cost</em></div><div class="kpi"><span>Gross margin</span><strong>${(margin*100).toFixed(1)}%</strong><em>Revenue less cost</em></div><div class="kpi"><span>Orders</span><strong>${orders.toLocaleString("en-IN")}</strong><em>Selected period</em></div>`;
-      const svg=document.getElementById("kestrel-chart"),w=620,h=290,p=72,top=24,bottom=42,plotW=w-p*2,plotH=h-top-bottom,max=Math.max(...values)*1.12;
-      const pts=values.map((v,i)=>[p+i*(plotW/(values.length-1)),top+plotH-v/max*plotH]);let s="";
-      for(let i=0;i<5;i++){const y=top+i*plotH/4;s+=`<line x1="${p}" x2="${w-p}" y1="${y}" y2="${y}" stroke="#26344a"/><text x="0" y="${y+4}">${fmtINR(max*(1-i/4))}</text>`}
-      pts.forEach((pt,i)=>{s+=`<text x="${pt[0]}" y="${h-10}" text-anchor="middle">${labels[i]}</text>`});
-      s+=`<path d="M${pts.map(pt=>pt.join(" ")).join(" L")}" fill="none" stroke="#57d8c7" stroke-width="3" class="chart-line"/>`;pts.forEach((pt,i)=>{s+=`<circle cx="${pt[0]}" cy="${pt[1]}" r="10" fill="transparent" tabindex="0" role="img" aria-label="${labels[i]}: ${fmtINR(values[i])}"/><circle cx="${pt[0]}" cy="${pt[1]}" r="4" fill="#57d8c7" stroke="#111c2e" stroke-width="2" pointer-events="none"/>`});svg.innerHTML=s;
-      chartHover(svg,pts,labels,values);
+      lineChart("kestrel-chart",values,labels,"#57d8c7");
       regionBars("kestrel-regions",kestrelRegions[period]);
       document.getElementById("kestrel-region-period").textContent=periodLabel;
     }
     document.querySelectorAll(".project-tab").forEach(tab=>tab.addEventListener("click",()=>{
       document.querySelectorAll(".project-tab").forEach(t=>{t.classList.remove("active");t.setAttribute("aria-selected","false")});tab.classList.add("active");tab.setAttribute("aria-selected","true");
       const isRetail=tab.dataset.project==="retail";document.getElementById("retail-dashboard").hidden=!isRetail;document.getElementById("kestrel-dashboard").hidden=isRetail;
+      if(isRetail)retailRender(document.querySelector("#retail-filters .filter.active").dataset.year);else kestrelRender(document.querySelector("#kestrel-filters .filter.active").dataset.period);
     }));
     document.querySelectorAll("#retail-filters .filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("#retail-filters .filter").forEach(x=>{x.classList.remove("active");x.setAttribute("aria-pressed","false")});b.classList.add("active");b.setAttribute("aria-pressed","true");retailRender(b.dataset.year)}));
     document.querySelectorAll("#kestrel-filters .filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("#kestrel-filters .filter").forEach(x=>{x.classList.remove("active");x.setAttribute("aria-pressed","false")});b.classList.add("active");b.setAttribute("aria-pressed","true");kestrelRender(b.dataset.period)}));
     retailRender("all");kestrelRender("all");
-    function chartHover(svg,points,labels,values){
+    function chartHover(svg,points,labels,values,width,height,top,bottom){
       const ns="http://www.w3.org/2000/svg",group=document.createElementNS(ns,"g"),guide=document.createElementNS(ns,"line"),box=document.createElementNS(ns,"rect"),label=document.createElementNS(ns,"text");
-      group.setAttribute("class","chart-hover");group.setAttribute("visibility","hidden");group.setAttribute("pointer-events","none");guide.setAttribute("y1","24");guide.setAttribute("y2","248");box.setAttribute("width","148");box.setAttribute("height","30");label.setAttribute("y","20");group.append(guide,box,label);svg.append(group);
-      function show(index){const [x,y]=points[index],boxX=Math.max(4,Math.min(x-74,468)),boxY=y<60?y+14:y-42;guide.setAttribute("x1",x);guide.setAttribute("x2",x);box.setAttribute("x",boxX);box.setAttribute("y",boxY);label.setAttribute("x",boxX+10);label.setAttribute("y",boxY+19);label.textContent=`${labels[index]} · ${fmtINR(values[index])}`;group.setAttribute("visibility","visible")}
+      const boxWidth=Math.min(148,width-8),boxHeight=30;
+      group.setAttribute("class","chart-hover");group.setAttribute("visibility","hidden");group.setAttribute("pointer-events","none");guide.setAttribute("y1",top);guide.setAttribute("y2",bottom);box.setAttribute("width",boxWidth);box.setAttribute("height",boxHeight);label.setAttribute("y","20");group.append(guide,box,label);svg.append(group);
+      function show(index){const [x,y]=points[index],boxX=Math.max(4,Math.min(x-boxWidth/2,width-boxWidth-4)),boxY=Math.max(top,Math.min(y<top+36?y+12:y-42,bottom-boxHeight));guide.setAttribute("x1",x);guide.setAttribute("x2",x);box.setAttribute("x",boxX);box.setAttribute("y",boxY);label.setAttribute("x",boxX+10);label.setAttribute("y",boxY+19);label.textContent=`${labels[index]} · ${fmtINR(values[index])}`;group.setAttribute("visibility","visible")}
       svg.querySelectorAll('circle[tabindex="0"]').forEach((point,index)=>{point.addEventListener("pointerenter",()=>show(index));point.addEventListener("pointermove",()=>show(index));point.addEventListener("pointerleave",()=>group.setAttribute("visibility","hidden"));point.addEventListener("focus",()=>show(index));point.addEventListener("blur",()=>group.setAttribute("visibility","hidden"))});
     }
+    let chartResizeTimer;
+    window.addEventListener("resize",()=>{clearTimeout(chartResizeTimer);chartResizeTimer=setTimeout(()=>{retailRender(document.querySelector("#retail-filters .filter.active").dataset.year);kestrelRender(document.querySelector("#kestrel-filters .filter.active").dataset.period)},100)});
     function countUp(element){
       const original=element.textContent;
       if(/[₹%]/.test(original))return;
